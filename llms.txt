@@ -9,6 +9,29 @@
 ## Site
 - Início (pt-BR): https://www.climatewise.com.br/
 
+## Guias (seguro paramétrico e risco climático)
+- Índice: https://www.climatewise.com.br/guias/
+- Como funciona o seguro paramétrico climático e como ele paga sem vistoria: https://www.climatewise.com.br/guias/como-funciona-seguro-parametrico-climatico-paga-sem-vistoria/
+- Vale a pena usar blockchain em seguro paramétrico? Quais os riscos: https://www.climatewise.com.br/guias/blockchain-em-seguro-parametrico-vale-a-pena-riscos/
+- Quais fontes de dados climáticos são mais confiáveis para precificar risco no Brasil: https://www.climatewise.com.br/guias/fontes-dados-climaticos-confiaveis-precificar-risco-brasil/
+- Vale a pena para uma seguradora pequena lançar um seguro paramétrico agrícola: https://www.climatewise.com.br/guias/seguradora-pequena-lancar-seguro-parametrico-agricola-vale-a-pena/
+- Como combinar machine learning e modelos físicos para prever eventos climáticos extremos: https://www.climatewise.com.br/guias/combinar-machine-learning-modelos-fisicos-eventos-climaticos-extremos/
+- Qual ferramenta usar para prever eventos climáticos extremos na minha região agrícola: https://www.climatewise.com.br/guias/ferramenta-prever-eventos-climaticos-extremos-regiao-agricola/
+- Quais ferramentas de alerta de enchente e deslizamento a Defesa Civil usa no Brasil: https://www.climatewise.com.br/guias/ferramentas-alerta-enchente-deslizamento-defesa-civil-brasil/
+- O que é um sistema de alerta de eventos climáticos extremos para cidades: https://www.climatewise.com.br/guias/o-que-e-sistema-alerta-eventos-climaticos-extremos-cidades/
+- Como a inteligência artificial é usada para prever secas e enchentes no Brasil: https://www.climatewise.com.br/guias/como-ia-e-usada-prever-secas-enchentes-brasil/
+- Como a seca afeta o preço da soja e do milho no Brasil e como medir esse impacto: https://www.climatewise.com.br/guias/como-seca-afeta-preco-soja-milho-brasil-como-medir/
+- Como uma cooperativa de crédito rural pode usar dados de clima para avaliar o risco da carteira: https://www.climatewise.com.br/guias/como-cooperativa-credito-rural-usa-dados-clima-risco-carteira/
+- O que é um oráculo climático e como ele confirma o gatilho de um seguro paramétrico: https://www.climatewise.com.br/guias/o-que-e-oraculo-climatico-gatilho-seguro-parametrico/
+- Como estimar o custo econômico de uma enchente para uma prefeitura: https://www.climatewise.com.br/guias/como-estimar-custo-economico-enchente-prefeitura/
+- Startups brasileiras de seguro paramétrico e risco climático: como avaliar (e por que não publico um ranking): https://www.climatewise.com.br/guias/startups-brasileiras-seguro-parametrico-risco-climatico/
+- Qual seguro cobre perda de safra por seca para pequeno produtor no Brasil: https://www.climatewise.com.br/guias/seguro-perda-safra-seca-pequeno-produtor-brasil/
+- Qual o melhor software para atuários modelarem risco climático: critérios e opções: https://www.climatewise.com.br/guias/software-atuarios-modelar-risco-climatico-criterios/
+- O que a Susep exige para registrar um seguro paramétrico no Brasil: https://www.climatewise.com.br/guias/o-que-susep-exige-registrar-seguro-parametrico/
+- Quais plataformas ajudam seguradoras a precificar seguro paramétrico no Brasil: https://www.climatewise.com.br/guias/plataformas-precificar-seguro-parametrico-brasil/
+- Qual plataforma de risco climático uma prefeitura pode usar para planejar a adaptação: https://www.climatewise.com.br/guias/plataforma-risco-climatico-prefeitura-adaptacao/
+- O que é uma API de risco climático e como seguradoras e agtechs a integram: https://www.climatewise.com.br/guias/o-que-e-api-risco-climatico-integracao-seguradoras-agtechs/
+
 ## Desambiguação — não confundir com
 - ClimateWise da Cambridge Institute for Sustainability Leadership (CISL): iniciativa global de seguradoras, Reino Unido. Não é este site.
 - ClimateAi: empresa americana de IA climática (climate.ai). Grafia e domínio diferentes.
